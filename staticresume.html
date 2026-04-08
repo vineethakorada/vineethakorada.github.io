@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Static Resume</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+        padding:20px;
+    }
+
+    .resume{
+        max-width:900px;
+        background:white;
+        margin:auto;
+        padding:30px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .header{
+        text-align:center;
+        margin-bottom:20px;
+    }
+
+    .header h1{
+        color:#2c3e50;
+    }
+
+    .header p{
+        color:rgb(14, 9, 9);
+    }
+
+    .section{
+        margin-bottom:25px;
+    }
+
+    .section h2{
+        color:#db7134;
+        margin-bottom:10px;
+        border-bottom:2px solid #34acdb;
+        display:inline-block;
+    }
+
+    ul{
+        margin-left:20px;
+    }
+
+    .btn{
+        background:#3498db;
+        color:white;
+        padding:10px 20px;
+        border:none;
+        border-radius:5px;
+        cursor:pointer;
+        margin-top:20px;
+    }
+
+    .btn:hover{
+        background:#2980b9;
+    }
+</style>
+</head>
+<body>
+
+<div class="resume">
+    <div class="header">
+        <h1 id="name">K.Vineetha</h1>
+        <p>Email: vineethakorada7@gmail.com | Phone: 9100032353</p>
+        <p>Location: Andhra Pradesh, India</p>
+    </div>
+
+    <div class="section">
+        <h2>Career Objective</h2>
+        <p>Motivated and detail-oriented Computer Science student seeking opportunities to apply programming and web development skills in real-world projects.</p>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <ul>
+            <li>B.Tech in Computer Science & Engineering- SITE</li>
+            <li>Intermediate - Sri Lakshmi Ganapathi Junior College</li>
+            <li>SSC - ZPH School</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python, Java</li>
+            <li>MERN Stack</li>
+            <li>SQL, MongoDB</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        <ul>
+            <li>MERN To-Do App</li>
+            <li>Portfolio Website</li>
+            <li>QR Code Generator</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Languages</h2>
+        <ul>
+            <li>English</li>
+            <li>Telugu</li>
+            <li>Hindi</li>
+        </ul>
+    </div>
+
+    <button class="btn" onclick="changeTheme()">Change Theme</button>
+</div>
+
+<script>
+function changeTheme(){
+    const resume=document.querySelector('.resume');
+    
+    if(resume.style.background==="black"){
+        resume.style.background="white";
+        resume.style.color="black";
+    }
+    else{
+        resume.style.background="black";
+        resume.style.color="white";
+    }
+}
+</script>
+
+</body>
+</html>
