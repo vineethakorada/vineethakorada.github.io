@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All-in-One Simple Page</title>
+    
+    <!-- CSS STYLING -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            transition: background-color 0.3s ease;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HTML STRUCTURE -->
+    <div class="container">
+        <h1 id="greeting">Hello, World!</h1>
+        <p>This page combines HTML, CSS, and JavaScript into a single file.</p>
+        <button id="actionBtn">Click Me</button>
+    </div>
+
+    <!-- JAVASCRIPT FUNCTIONALITY -->
+    <script>
+        // Select elements from the DOM
+        const button = document.getElementById('actionBtn');
+        const greeting = document.getElementById('greeting');
+        const body = document.body;
+
+        // Add a click event listener to the button
+        button.addEventListener('click', () => {
+            // Change text content
+            greeting.textContent = "You clicked it!";
+            
+            // Toggle a simple visual theme update
+            body.style.backgroundColor = "#e0f7fa";
+            button.style.backgroundColor = "#00838f";
+            button.textContent = "Done!";
+        });
+    </script>
+
+</body>
+</html>
